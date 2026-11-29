@@ -28,11 +28,13 @@ export default class InAppUpdates extends InAppUpdatesBase {
     this.eventEmitter = new NativeEventEmitter(WpbInAppUpdates);
     this.eventEmitter.addListener(
       WpbInAppUpdatesOrEmpty?.IN_APP_UPDATE_STATUS_KEY,
-      this.onIncomingNativeStatusUpdate
+      (event: unknown) =>
+        this.onIncomingNativeStatusUpdate(event as StatusUpdateEvent)
     );
     this.eventEmitter.addListener(
       WpbInAppUpdatesOrEmpty?.IN_APP_UPDATE_RESULT_KEY,
-      this.onIncomingNativeResult
+      (event: unknown) =>
+        this.onIncomingNativeResult(event as InstallationResult)
     );
   }
 

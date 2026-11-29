@@ -17,7 +17,7 @@ export default class InAppUpdatesBase {
   }
 
   public throwError = (err: string | Error, scope: string) => {
-    throw new Error(`${this.name} ${`${scope} ` || ''}error: ${err}`);
+    throw new Error(`${this.name} ${scope ? `${scope} ` : ''}error: ${err}`);
   };
 
   public toString = (): string => {

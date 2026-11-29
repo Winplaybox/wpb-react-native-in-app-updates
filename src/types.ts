@@ -10,8 +10,7 @@ export enum AndroidInstallStatus {
 }
 
 export type InstallationResult =
-  | AndroidInstallStatus.INSTALLED
-  | AndroidInstallStatus.CANCELED;
+  AndroidInstallStatus.INSTALLED | AndroidInstallStatus.CANCELED;
 
 export type StatusUpdateEvent = {
   bytesDownloaded: any;
@@ -148,8 +147,7 @@ export interface IosNeedsUpdateResponse extends NeedsUpdateResponseBase {
   other: IosPerformCheckResponse;
 }
 export type NeedsUpdateResponse =
-  | IosNeedsUpdateResponse
-  | AndroidNeedsUpdateResponse;
+  IosNeedsUpdateResponse | AndroidNeedsUpdateResponse;
 
 export type IosStartUpdateOptions = {
   title?: string;
@@ -161,5 +159,4 @@ export type IosStartUpdateOptions = {
 };
 
 export type StartUpdateOptions =
-  | IosStartUpdateOptions
-  | AndroidStartUpdateOptions;
+  IosStartUpdateOptions | AndroidStartUpdateOptions;
