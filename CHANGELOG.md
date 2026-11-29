@@ -1,3 +1,11 @@
+# 1.1.x -> 2.0.0
+
+- Dependencies updated to latest (semver, underscore, react-native-device-info 15, react-native-siren, TypeScript 6, ESLint 10 flat config, Jest 30, bob 0.44).
+- Android: AGP 8, `compileSdk`/`targetSdk` 35, `minSdk` 24, `namespace` set, `jcenter()` removed.
+- Android: replaced discontinued `com.google.android.play:core` with `com.google.android.play:app-update` (override with `playAppUpdateVersion` in `ext`). Required for apps targeting SDK 34+.
+- Fix: error message prefix in `throwError` was always built with the scope.
+- Added CI, weekly Dependabot and an npm publish workflow.
+
 # 0.\*.\* -> 1.0.*
 
 BREAKING CHANGES:
