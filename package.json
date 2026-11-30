@@ -41,13 +41,16 @@
     "flexible-update",
     "immediate-update"
   ],
-  "repository": "https://github.com/Winplaybox/wpb-react-native-in-app-updates",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winplaybox-npm/wpb-react-native-in-app-updates.git"
+  },
   "author": "Winplaybox <winplaybox@gmail.com> (https://github.com/Winplaybox)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Winplaybox/wpb-react-native-in-app-updates/issues"
+    "url": "https://github.com/winplaybox-npm/wpb-react-native-in-app-updates/issues"
   },
-  "homepage": "https://github.com/Winplaybox/wpb-react-native-in-app-updates#readme",
+  "homepage": "https://github.com/winplaybox-npm/wpb-react-native-in-app-updates#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
